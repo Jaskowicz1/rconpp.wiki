@@ -1,4 +1,4 @@
-The Source RCON protocol is a TCP protocol made by Valve, originally for Source Dedicated Servers which many other games took use of. Valve explain it pretty well over at [this page](https://developer.valvesoftware.com/wiki/Source_RCON_Protocol), however, I do feel like some details are missing or just easily skipped. So, I'm going to re-document the RCON protocol here.
+The Source RCON protocol is a TCP protocol made by Valve, originally for Source Dedicated Servers which many other games took use of. The community that run the documentation for this explain it pretty well over at [this page](https://developer.valvesoftware.com/wiki/Source_RCON_Protocol), however, I do feel like some details are missing or just easily skipped. So, I'm going to re-document the RCON protocol here.
 
 ## Packet Structure
 
